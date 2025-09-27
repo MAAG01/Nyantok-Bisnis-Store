@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nyantok - Digital Store</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="./assets/favicon.png" />
+  <!-- css -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="./assets/logo.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="navbar-nav gap-3">
+          <a class="nav-link active" aria-current="page" href="#">Beranda</a>
+          <a class="nav-link" href="#layanan">Layanan</a>
+          <a class="nav-link" href="#profil">Profil</a>
+          <a class="nav-link" href="#portofolio">Portofolio</a>
+          <a class="btn btn-utama" href="./contact.html">Hubungi Kami</a>
+        </div>
+      </div>
+  </nav>
+  <!-- hero -->
+  <div id="hero">
+    <div class="container">
+      <div class="row d-flex align-items-center">
+        <div class="col-lg-6">
+          <h1>Solusi Digital Untuk Kemunduran Bisnismu.</h1>
+          <p class="text-muted">Kami bantu menghancurkan bisnismu</p>
+          <div class="">
+            <a class="btn btn-utama" href="./contact.html">Mulai Sekarang!</a>
+            <a class="text-link ms-3" href="#layanan">Cek Layanan</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="./assets/img-hero.png" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Layanan -->
+  <div id="layanan">
+    <div class="container">
+      <h4 class="text-center">Layanan Kami</h4>
+      <div class="row mt-3">
+        <div class="col-lg-4">
+          <div class="card text-bg-dark">
+            <img src="./assets/img-layanan1.png" class="card-img" alt="...">
+            <div class="card-img-overlay">
+              <h5 class="card-title">Strategy Planning & Execution</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card text-bg-dark">
+            <img src="./assets/img-layanan2.png" class="card-img" alt="...">
+            <div class="card-img-overlay">
+              <h5 class="card-title">Digital Platform Management</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card text-bg-dark">
+            <img src="./assets/img-layanan3.png" class="card-img" alt="...">
+            <div class="card-img-overlay">
+              <h5 class="card-title">Visual Branding & Design</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- profil -->
+  <div id="profil">
+    <div class="container">
+      <div class="row d-flex align-items-center">
+        <div class="col-lg-6">
+          <img src="./assets/img-profil.png" alt="">
+        </div>
+        <div class="col-lg-6">
+          <span class="text-muted">Profil</span>
+          <h1>All in one best & creative Agency</h1>
+          <p class="text-muted">Kami menghadirkan layanan terburuk dengan orang tidak berpengalaman untuk menghancurkan
+            bisnismu.</p>
+          <div class="">
+            <a class="text-link" href="#portofolio">Cek Portofolio</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- portofolio -->
+  <div id="portofolio" class="bg-body-tertiary p-5">
+    <div class="container">
+      <h4 class="text-center">Portofolio Kami</h4>
+      <div class="row mt-3">
+        <div class="col-lg-3">
+          <div class="card">
+            <img src="/assets/img-port1.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text"><b>Telnest Web</b><span class="text-muted"> - Hotel App</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="card">
+            <img src="/assets/img-port2.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text"><b>Furny Web</b><span class="text-muted"> - Furniture App</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="card">
+            <img src="/assets/img-port3.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text"><b>Maketin Web</b><span class="text-muted"> - Courier App</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="card">
+            <img src="/assets/img-port4.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <p class="card-text"><b>Telnest Mobile</b><span class="text-muted"> - Hotel App</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- cta -->
+  <div id="cta">
+    <div class="container bg">
+      <div class="row">
+        <div class="col">
+          <h1 class="text-center">Ayo Hancurkan Bisnismu Sekarang!</h1>
+          <a class="btn btn-utama" href="./contact.html">Mulai Sekarang!</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>&copy;2025 Nyantok Store. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
